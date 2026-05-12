@@ -1,0 +1,60 @@
+/* Write your code here. */
+.container {
+  background-color: white;
+  height: 60vh;
+}
+.boxContainer {
+  display: flex;
+  align-items: end;
+  gap: 40px;
+}
+
+.heading {
+  color: black;
+  font-family: Roboto;
+}
+
+.small {
+  background-color: #fbbf24;
+  font-family: Bree Serif;
+  color: white;
+  width: 120px;
+  height: 120px;
+  padding: 50px;
+  margin: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.medium {
+  background-color: #38bdf8;
+  font-family: Bree Serif;
+  color: white;
+  width: 180px;
+  height: 180px;
+  padding: 50px;
+  margin: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.large {
+  background-color: #ec4899;
+  font-family: Bree Serif;
+  color: white;
+  width: 320px;
+  height: 320px;
+  padding: 50px;
+  margin: 50px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.centerAlign {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 300px;
+}
